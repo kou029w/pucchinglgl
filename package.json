@@ -7,9 +7,9 @@
   "author": "Kohei Watanabe <kou029w@gmail.com>",
   "license": "MIT",
   "devDependencies": {
-    "@tsconfig/bun": "1.0.11",
-    "@tsconfig/strictest": "2.0.8",
-    "@types/bun": "1.4.4",
+    "@tsconfig/bun": "1.0.12",
+    "@tsconfig/strictest": "2.0.9",
+    "@types/bun": "1.4.5",
     "tone": "15.1.22"
   },
   "scripts": {
