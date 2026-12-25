@@ -2,6 +2,9 @@ name: build
 on:
   push:
     branches-ignore: [master]
+permissions:
+  contents: read
+
 jobs:
   main:
     runs-on: ubuntu-latest
